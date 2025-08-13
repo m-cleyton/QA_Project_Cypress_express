@@ -1,0 +1,14 @@
+{
+  "name": "cypress-express-mark",
+  "version": "1.0.0",
+  "description": "Projeto de testes end2end no MarkL",
+  "main": "index.js",
+  "author": "Cleyton Silva",
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "12.2.0"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^7.6.0"
+  }
+}
